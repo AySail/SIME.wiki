@@ -1,1 +1,1 @@
-SIME **_ "Markdown with style"_** ![SLIME lOGO](docs/logo.svg)
+"Markdown with style"
